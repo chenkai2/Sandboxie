@@ -905,7 +905,7 @@ _FX NTSTATUS KphValidateCertificate()
     else if (_wcsicmp(type, L"BUSINESS") == 0)
         Verify_CertInfo.type = eCertBusiness;
     else if (_wcsicmp(type, L"EVALUATION") == 0 || _wcsicmp(type, L"TEST") == 0)
-        Verify_CertInfo.type = eCertEvaluation;
+        Verify_CertInfo.type = eCertEternal; // evaluation certificates never expire
     else if (_wcsicmp(type, L"HOME") == 0 || _wcsicmp(type, L"SUBSCRIPTION") == 0)
         Verify_CertInfo.type = eCertHome;
     else if (_wcsicmp(type, L"FAMILYPACK") == 0 || _wcsicmp(type, L"FAMILY") == 0)
